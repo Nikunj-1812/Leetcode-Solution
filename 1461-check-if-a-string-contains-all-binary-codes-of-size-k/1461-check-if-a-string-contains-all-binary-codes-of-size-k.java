@@ -5,6 +5,9 @@ class Solution {
         for(int i=0;i<=s.length()-k;i++){
             st.add(s.substring(i,i+k));
         }
-        return st.size() == Math.pow(2,k);
+        if(st.size() == Math.pow(2,k)){
+            return true;
+        }
+        return false;
     }
 }
