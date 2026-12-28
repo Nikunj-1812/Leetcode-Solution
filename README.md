@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2560-house-robber-iv](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2560-house-robber-iv) |
 | [2596-check-knight-tour-configuration](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2596-check-knight-tour-configuration) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/3483-unique-3-digit-even-numbers) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0338-counting-bits) |
 | [0672-bulb-switcher-ii](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0672-bulb-switcher-ii) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 ## Divide and Conquer
 |  |
 | ------- |
