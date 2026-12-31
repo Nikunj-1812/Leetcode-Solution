@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1590-make-sum-divisible-by-p](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1590-make-sum-divisible-by-p) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1776-car-fleet-ii](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1776-car-fleet-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1905-count-sub-islands](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1992-find-all-groups-of-farmland) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0836-rectangle-overlap) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1776-car-fleet-ii](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1776-car-fleet-ii) |
 | [2409-count-days-spent-together](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2409-count-days-spent-together) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1776-car-fleet-ii](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1776-car-fleet-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Greedy
@@ -579,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0739-daily-temperatures) |
+| [1776-car-fleet-ii](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1776-car-fleet-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/2104-sum-of-subarray-ranges) |
 ## Range Minimum/Maximum Query
 |  |
@@ -589,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/0239-sliding-window-maximum) |
+| [1776-car-fleet-ii](https://github.com/Nikunj-1812/Leetcode-Solution/tree/master/1776-car-fleet-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
